@@ -6,9 +6,9 @@
 
 The funniest one-line excuse for replying "k" to a three-paragraph message — entered on [make.fun](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707).
 
-> I sent your three paragraphs to my therapist, and she prescribed the healthiest reply I could manage: one letter. So: k.
+> I read all three paragraphs, took notes, slept on it, and woke up with the perfect reply: k.
 
-`main.py` is a deterministic program: it writes that single line (120 characters, no trailing newline) to `/output/entry.txt`, inside the competition's 1–280 character gate.
+`main.py` is a deterministic program: it writes that single line (92 characters, no trailing newline) to `/output/entry.txt`, inside the competition's 1–280 character gate.
 
 ## Run it
 

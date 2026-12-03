@@ -13,8 +13,8 @@ gate.
 from pathlib import Path
 
 EXCUSE = (
-    "I sent your three paragraphs to my therapist, and she prescribed "
-    "the healthiest reply I could manage: one letter. So: k."
+    "I read all three paragraphs, took notes, slept on it, and woke up "
+    "with the perfect reply: k."
 )
 
 
